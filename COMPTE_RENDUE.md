@@ -14,7 +14,7 @@ règles. La règle infrastructure est placée avant la règle authentification :
 
 ## Analyse critique
 
-- `no outage` renvoie `unknown/review`, alors que c'est une négation qui ne décrit pas une panne :
+- `no outage` renvoie `infra/high`, alors que c'est une négation qui ne décrit pas une panne :
   le test montre qu'une simple recherche de mot-clé peut mal interpréter le contexte.
 - `wireless unavailable` renvoie `unknown/review` : il échappe au motif `wifi` et montrerait
   qu'une catégorie réseau devrait reconnaître des synonymes comme `wireless`.
